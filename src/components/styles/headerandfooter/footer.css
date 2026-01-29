@@ -1,0 +1,207 @@
+/* ================= Root Footer ================= */
+.footer {
+    background: #000;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ================= Container ================= */
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 64px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 48px;
+}
+
+/* ================= Logo ================= */
+.footer-logo {
+    width: clamp(90px, 7vw, 115px);
+    /* 👈 perfect balance */
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 18px;
+    display: block;
+    filter: drop-shadow(0 6px 14px rgba(192, 155, 80, 0.18));
+}
+
+/* ================= Text ================= */
+.footer-text {
+    color: #d1d5db;
+    line-height: 1.75;
+    font-size: 15px;
+    max-width: 420px;
+}
+
+/* ================= Headings ================= */
+.footer-heading {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    color: #ffffff;
+    position: relative;
+    letter-spacing: 0.3px;
+}
+
+.footer-heading::after {
+    content: "";
+    display: block;
+    width: 34px;
+    height: 2px;
+    background: #C09B50;
+    margin-top: 6px;
+    border-radius: 2px;
+}
+
+/* ================= Lists ================= */
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-box ul li {
+    font-size: 14.5px;
+    margin-bottom: 12px;
+    color: #cbd5e1;
+    cursor: pointer;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.footer-box ul li:hover {
+    color: #C09B50;
+    transform: translateX(5px);
+}
+
+/* ================= Contact ================= */
+.contact-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 14.5px;
+    line-height: 1.6;
+}
+
+.contact-list svg {
+    color: #C09B50;
+    margin-top: 3px;
+    min-width: 16px;
+}
+
+.contact-list a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.contact-list a:hover {
+    color: #C09B50;
+}
+
+/* ================= Bottom Section ================= */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    max-width: 1200px;
+    margin: auto;
+    padding: 24px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+/* ================= Glass Icons (iOS Style) ================= */
+.social-icons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.social-icons a,
+.scroll-top {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+    /* Glassmorphism */
+    background: rgba(192, 155, 80, 0.12);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(192, 155, 80, 0.35);
+    color: #C09B50;
+
+    transition:
+        background 0.35s ease,
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        color 0.35s ease;
+}
+
+/* Hover – Premium lift */
+.social-icons a:hover,
+.scroll-top:hover {
+    background: rgba(192, 155, 80, 0.85);
+    color: #000;
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 14px 32px rgba(192, 155, 80, 0.45);
+}
+
+/* Active – Pressed feel */
+.social-icons a:active,
+.scroll-top:active {
+    transform: scale(0.94);
+    box-shadow: 0 6px 14px rgba(192, 155, 80, 0.3);
+}
+
+/* ================= Accessibility ================= */
+.footer a:focus,
+.footer button:focus {
+    outline: 2px solid #C09B50;
+    outline-offset: 3px;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 768px) {
+    .footer-container {
+        padding: 48px 16px;
+        gap: 36px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-logo {
+        width: 95px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-logo {
+        width: 85px;
+        margin: 0 auto 16px auto;
+    }
+
+    .footer-heading {
+        font-size: 16px;
+    }
+}

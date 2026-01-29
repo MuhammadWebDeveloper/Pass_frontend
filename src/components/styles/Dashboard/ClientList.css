@@ -1,0 +1,128 @@
+.client-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.client-item {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.client-item:hover {
+    background-color: #f9f9f9;
+}
+
+.client-item:last-child {
+    border-bottom: none;
+}
+
+.client-info {
+    flex: 1;
+}
+
+.client-name {
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 4px;
+}
+
+.client-email {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 2px;
+}
+
+.client-phone {
+    font-size: 13px;
+    color: #888;
+}
+
+.client-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.client-action-btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.2s ease;
+}
+
+.edit-btn {
+    background-color: #F39C12;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #D68910;
+}
+
+.delete-btn {
+    background-color: #E74C3C;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #C0392B;
+}
+
+.btn-add {
+    padding: 5px 10px;
+    background-color: #C09B50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-add:hover {
+    background-color: #a88340;
+}
+
+.btn-add-client {
+    padding: 8px 16px;
+    background-color: #C09B50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-add-client:hover {
+    background-color: #a88340;
+}
+
+.loading-spinner {
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #C09B50;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 10px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

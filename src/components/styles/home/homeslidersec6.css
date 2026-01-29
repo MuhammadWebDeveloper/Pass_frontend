@@ -1,0 +1,96 @@
+/* ================= ROOT ================= */
+.inspection-carousel {
+    width: 100%;
+    background-color: #ffffff;
+    font-family: "Inter", sans-serif;
+    padding: 2.5rem 0;
+}
+
+/* ================= WRAPPER ================= */
+.inspection-carousel .inspection-carousel__wrapper {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* ================= SINGLE ICON ================= */
+.inspection-carousel .inspection-carousel__icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    opacity: 0.6;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.inspection-carousel .inspection-carousel__icon:hover {
+    opacity: 1;
+    transform: translateY(-5px);
+}
+
+/* ================= ICON IMAGE ================= */
+.inspection-carousel .inspection-carousel__icon img {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 0.5rem;
+}
+
+/* ================= ICON TEXT ================= */
+.inspection-carousel .inspection-carousel__icon span {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #000000;
+    text-align: center;
+    letter-spacing: 0.3px;
+}
+
+/* ================= DIVIDER ================= */
+.inspection-carousel .inspection-carousel__divider {
+    max-width: 1280px;
+    height: 1px;
+    background-color: #C09B50;
+    opacity: 0.4;
+    margin: 2rem auto 0;
+}
+
+/* ================= SWIPER PAGINATION DOTS ================= */
+.inspection-carousel .swiper-pagination-bullets {
+    margin-top: 1.5rem;
+}
+
+.inspection-carousel .swiper-pagination-bullet {
+    background-color: #C09B50;
+    opacity: 0.5;
+    width: 10px;
+    height: 10px;
+}
+
+.inspection-carousel .swiper-pagination-bullet-active {
+    opacity: 1;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .inspection-carousel .inspection-carousel__icon img {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .inspection-carousel .inspection-carousel__icon img {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+@media (max-width: 480px) {
+    .inspection-carousel .inspection-carousel__icon img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .inspection-carousel .inspection-carousel__icon span {
+        font-size: 0.75rem;
+    }
+}

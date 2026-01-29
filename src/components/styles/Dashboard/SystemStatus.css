@@ -1,0 +1,32 @@
+.status-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.status-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.status-item:last-child {
+    border-bottom: none;
+}
+
+.status-icon {
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.status-label {
+    flex: 1;
+    font-weight: 500;
+    color: #000;
+}
+
+.status-value {
+    font-weight: 600;
+    font-size: 14px;
+}

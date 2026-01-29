@@ -1,0 +1,237 @@
+/* ================= ABOUT US SECTION ================= */
+.aboutus-section {
+    width: 100%;
+    padding: 4rem 1.5rem;
+    background-color: #fff;
+    color: #000;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ================= CONTAINER ================= */
+.aboutus-section .aboutus-section__container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* Large screens: row layout */
+@media(min-width: 1024px) {
+    .aboutus-section .aboutus-section__container {
+        flex-direction: row;
+        gap: 3rem;
+        align-items: center;
+    }
+}
+
+/* ================= LEFT CONTENT ================= */
+.aboutus-section .aboutus-section__left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Label Tag */
+.aboutus-section .aboutus-section__label {
+    display: inline-flex;
+    align-items: center;
+    background-color: #f3f3f3;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #555;
+    letter-spacing: 0.05em;
+    gap: 0.5rem;
+    width: max-content;
+}
+
+.aboutus-section .aboutus-section__label-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    background-color: #C09B50;
+    border-radius: 50%;
+}
+
+/* Title */
+.aboutus-section .aboutus-section__title {
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #C09B50;
+    font-family: 'Sans-serif';
+}
+
+/* Paragraphs */
+.aboutus-section .aboutus-section__text {
+    font-size: 1rem;
+    color: #000;
+    line-height: 1.7;
+}
+
+/* Button */
+.aboutus-section .aboutus-section__button {
+    width: fit-content;
+    padding: 0.5rem 1.5rem;
+    background-color: #C09B50;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.aboutus-section .aboutus-section__button:hover {
+    background-color: #a3864260;
+    border: 2px solid #C09B50;
+    transform: translateY(-2px);
+}
+
+/* ================= RIGHT CONTENT ================= */
+.aboutus-section .aboutus-section__right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: relative;
+}
+
+/* Vertical Text */
+.aboutus-section .aboutus-section__vertical-text {
+    position: absolute;
+    top: 25%;
+    left: 0;
+    transform: translateX(-100%) rotate(-90deg);
+    font-weight: 800;
+    font-size: 2rem;
+    color: #C09B50;
+    white-space: nowrap;
+}
+
+.aboutus-section .aboutus-section__highlight {
+    color: #C09B50;
+}
+
+/* Main Image */
+.aboutus-section .aboutus-section__main-image {
+    width: 100%;
+    height: 18rem;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+@media(min-width: 1024px) {
+    .aboutus-section .aboutus-section__main-image {
+        height: 20rem;
+    }
+}
+
+/* Small Images */
+.aboutus-section .aboutus-section__small-images {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.aboutus-section .aboutus-section__small-image {
+    flex: 1;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+@media(min-width: 1024px) {
+    .aboutus-section .aboutus-section__small-image {
+        height: 12rem;
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 1024px) {
+    .aboutus-section .aboutus-section__vertical-text {
+        font-size: 1.5rem;
+        top: 20%;
+        left: -1rem;
+    }
+}
+
+@media(max-width: 768px) {
+    .aboutus-section .aboutus-section__container {
+        gap: 2rem;
+    }
+
+    .aboutus-section .aboutus-section__main-image {
+        height: 16rem;
+    }
+
+    .aboutus-section .aboutus-section__small-image {
+        height: 8rem;
+    }
+
+    .aboutus-section .aboutus-section__vertical-text {
+        display: none;
+    }
+}
+
+@media(max-width: 480px) {
+    .aboutus-section .aboutus-section__title {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+    }
+
+    .aboutus-section .aboutus-section__text {
+        font-size: 0.9rem;
+    }
+
+    .aboutus-section .aboutus-section__button {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .aboutus-section .aboutus-section__main-image {
+        height: 14rem;
+    }
+
+    .aboutus-section .aboutus-section__small-image {
+        height: 7rem;
+    }
+}
+
+/* ================= ULTRA-SMALL SCREENS (320px) ================= */
+@media(max-width: 360px) {
+    .aboutus-section {
+        padding: 3rem 1rem;
+    }
+
+    .aboutus-section .aboutus-section__title {
+        font-size: 1.3rem;
+        line-height: 1.2;
+    }
+
+    .aboutus-section .aboutus-section__text {
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+
+    .aboutus-section .aboutus-section__button {
+        padding: 0.4rem 0.9rem;
+        font-size: 0.85rem;
+    }
+
+    .aboutus-section .aboutus-section__main-image {
+        height: 12rem;
+    }
+
+    .aboutus-section .aboutus-section__small-images {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .aboutus-section .aboutus-section__small-image {
+        height: 5.5rem;
+    }
+}

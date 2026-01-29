@@ -1,0 +1,143 @@
+/* Container */
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* stack vertically */
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom right, #f5f7fa, #c3cfe2);
+    font-family: "Inter", sans-serif;
+    padding: 2rem 1rem;
+    gap: 1.5rem;
+    /* space between buttons and card */
+}
+
+/* Back Button OUTSIDE */
+.register-container .back-btn {
+    background: black;
+    color: #C09B50;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s;
+}
+
+.register-container .back-btn:hover {
+    background: #333;
+}
+
+/* Card */
+.register-container .register-card {
+    background: #fff;
+    padding: 2rem 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+/* Title */
+.register-container .register-card .register-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: black;
+}
+
+/* Form */
+.register-container .register-card .register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Form Groups */
+.register-container .register-card .register-form .form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.register-container .register-card .register-form .form-group label {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: black;
+}
+
+.register-container .register-card .register-form .form-group input,
+.register-container .register-card .register-form .form-group select {
+    padding: 0.65rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.2s;
+}
+
+.register-container .register-card .register-form .form-group input:focus,
+.register-container .register-card .register-form .form-group select:focus {
+    border-color: #C09B50;
+    box-shadow: 0 0 0 2px rgba(192, 155, 80, 0.2);
+}
+
+/* Submit Button inside card */
+.register-container .register-card .register-form .register-btn {
+    background-color: #C09B50;
+    color: black;
+    font-weight: 600;
+    padding: 0.8rem 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.register-container .register-card .register-form .register-btn:hover {
+    background-color: #a3864b;
+}
+
+/* Message */
+.register-container .register-card .register-message {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: #ff4d4d;
+}
+
+/* Start Inspection Button OUTSIDE */
+.register-container .start-inspection-btn {
+    background: black;
+    color: #C09B50;
+    border-radius: 8px;
+    padding: 0.8rem 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.register-container .start-inspection-btn:hover {
+    background: #333;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .register-container .register-card {
+        padding: 1.5rem 1.8rem;
+    }
+
+    .register-container .register-card .register-title {
+        font-size: 1.5rem;
+    }
+
+    .register-container .back-btn,
+    .register-container .start-inspection-btn {
+        width: 100%;
+        text-align: center;
+    }
+}

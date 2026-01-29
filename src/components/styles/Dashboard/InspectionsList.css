@@ -1,0 +1,167 @@
+/* ================= INSPECTIONS LIST CONTAINER ================= */
+.inspections-list-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: "Inter", sans-serif;
+}
+
+/* ================= GRID ================= */
+.inspections-list-container .inspections-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* ================= INSPECTION CARD ================= */
+.inspections-list-container .inspection-card {
+    background: #1e1e1e;
+    color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(192, 155, 80, 0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= HEADER ================= */
+.inspections-list-container .inspection-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.inspections-list-container .status-badge {
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+    background: #555;
+    text-transform: capitalize;
+}
+
+.inspections-list-container .status-draft {
+    background: #ff9800;
+}
+
+.inspections-list-container .status-in-progress {
+    background: #2196f3;
+}
+
+.inspections-list-container .status-completed {
+    background: #4caf50;
+}
+
+/* ================= DETAILS ================= */
+.inspections-list-container .inspection-details p {
+    margin: 4px 0;
+    line-height: 1.4;
+}
+
+/* ================= ISSUES ================= */
+.inspections-list-container .inspection-issues-wrapper {
+    margin-top: 15px;
+}
+
+.inspections-list-container .toggle-issues-btn {
+    background: #C09B50;
+    color: #000;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.inspections-list-container .toggle-issues-btn:hover {
+    background: transparent;
+    color: #C09B50;
+    border: 1px solid #C09B50;
+}
+
+/* ================= ISSUE CARD ================= */
+.inspections-list-container .issue-card {
+    background: #2b2b2b;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #444;
+}
+
+.inspections-list-container .issue-card h4 {
+    margin-bottom: 6px;
+    color: #C09B50;
+}
+
+.inspections-list-container .issue-images {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 6px;
+}
+
+.inspections-list-container .issue-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 6px;
+    margin-bottom: 6px;
+}
+
+/* ================= BACK BUTTON ================= */
+.inspections-list-container .back-btn {
+    background: #C09B50;
+    color: #000;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.inspections-list-container .back-btn:hover {
+    background: transparent;
+    color: #C09B50;
+    border: 1px solid #C09B50;
+}
+
+/* ================= CRUD BUTTONS ================= */
+.inspections-list-container .inspection-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.inspections-list-container .inspection-actions button {
+    background: #C09B50;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.inspections-list-container .inspection-actions button:hover {
+    background: transparent;
+    color: #C09B50;
+    border: 1px solid #C09B50;
+}
+
+/* ================= LOADING & ERROR ================= */
+.inspections-list-container .loading,
+.inspections-list-container .error {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #C09B50;
+    margin-top: 50px;
+}

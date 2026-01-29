@@ -1,0 +1,108 @@
+/* ================= PAGE ================= */
+.login-page {
+    position: relative;
+    min-height: 100vh;
+    background: url("../../../assets/hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Inter", sans-serif;
+}
+
+/* ================= OVERLAY ================= */
+.login-page .login-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.65));
+    z-index: 1;
+}
+
+/* ================= CARD ================= */
+.login-page .login-card {
+    position: relative;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 40px 35px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 14px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(192, 155, 80, 0.3);
+}
+
+/* ================= TEXT ================= */
+.login-page .login-title {
+    color: #C09B50;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.login-page .login-subtitle {
+    color: #ccc;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+/* ================= FORM ================= */
+.login-page .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-page .login-form input {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 12px 14px;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 0.95rem;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.login-page .login-form input::placeholder {
+    color: #aaa;
+}
+
+.login-page .login-form input:focus {
+    border-color: #C09B50;
+}
+
+/* ================= BUTTON ================= */
+.login-page .login-form button {
+    margin-top: 10px;
+    background: #C09B50;
+    color: #000;
+    font-weight: 600;
+    border: none;
+    padding: 12px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.login-page .login-form button:hover {
+    background: transparent;
+    color: #C09B50;
+    border: 1px solid #C09B50;
+    transform: scale(1.03);
+}
+
+/* ================= MESSAGE ================= */
+.login-page .login-message {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #C09B50;
+    text-align: center;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 480px) {
+    .login-page .login-card {
+        padding: 30px 22px;
+    }
+}

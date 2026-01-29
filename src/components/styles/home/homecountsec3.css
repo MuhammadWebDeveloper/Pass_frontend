@@ -1,0 +1,223 @@
+/* ================= HOUSE SECTION ================= */
+.house-section {
+    width: 100%;
+    background-color: #000;
+    color: #ffffff;
+    padding: 4rem 1.5rem;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+/* ================= CONTAINER ================= */
+.house-section__container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+@media (min-width: 768px) {
+    .house-section__container {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 4rem;
+    }
+}
+
+/* ================= CONTENT ================= */
+.house-section__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.house-section__title {
+    font-size: clamp(1.75rem, 4vw, 2.6rem);
+    font-weight: 800;
+    color: #C09B50;
+    line-height: 1.2;
+}
+
+.house-section__description {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: #cccccc;
+    max-width: 640px;
+}
+
+/* ================= LIST GRID ================= */
+.house-section__list-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem 2.5rem;
+}
+
+@media (min-width: 640px) {
+    .house-section__list-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ================= LIST ================= */
+.house-section__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+/* ================= ACCORDION ================= */
+.house-section__accordion {
+    width: 100%;
+}
+
+/* ================= ACCORDION HEADER ================= */
+.house-section__accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid #333;
+    transition: color 0.25s ease;
+}
+
+.house-section__accordion-header:hover {
+    color: #C09B50;
+}
+
+.house-section__accordion-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* ================= ICON ================= */
+.house-section__icon {
+    width: 1.6rem;
+    height: 1.6rem;
+    background-color: #C09B50;
+    color: #000;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* ================= CHEVRON ================= */
+.house-section__chevron {
+    width: 1.3rem;
+    height: 1.3rem;
+    color: #C09B50;
+    transition: transform 0.3s ease;
+}
+
+.house-section__chevron.rotate {
+    transform: rotate(180deg);
+}
+
+/* ================= DETAILS PANEL ================= */
+.house-section__details {
+    margin: 0.75rem 0 1.25rem 2rem;
+    padding: 1.25rem 1.5rem;
+    background-color: #111;
+    border-left: 4px solid #C09B50;
+    border-radius: 8px;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.house-section__details-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #C09B50;
+    margin-bottom: 0.5rem;
+}
+
+.house-section__details-text {
+    font-size: 0.9rem;
+    color: #cccccc;
+    line-height: 1.65;
+    margin-bottom: 0.6rem;
+}
+
+.house-section__details-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.house-section__details-list li {
+    font-size: 0.85rem;
+    color: #dddddd;
+    margin-bottom: 0.35rem;
+}
+
+/* ================= STATS ================= */
+.house-section__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.house-section__stat-card {
+    flex: 1 1 180px;
+    background-color: #111;
+    padding: 1.75rem 1.25rem;
+    text-align: center;
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.house-section__stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+}
+
+.house-section__stat-number {
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: #C09B50;
+}
+
+.house-section__stat-label {
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    color: #ffffff;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .house-section {
+        padding: 3rem 1.25rem;
+    }
+
+    .house-section__stats {
+        flex-direction: column;
+    }
+
+    .house-section__details {
+        margin-left: 1.25rem;
+    }
+}

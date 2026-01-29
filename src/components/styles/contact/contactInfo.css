@@ -1,0 +1,107 @@
+/* ================= CONTACT INFO SECTION ================= */
+.contact-info {
+    width: 100%;
+    padding: 4rem 1rem;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-info__wrapper {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: nowrap;
+    /* Keep in one line on larger screens */
+    max-width: 1200px;
+    justify-content: center;
+    overflow-x: auto;
+    /* Add horizontal scroll if screen is small */
+    padding-bottom: 1rem;
+    /* space for scrollbar */
+}
+
+/* ================= CONTACT CARD ================= */
+.contact-info__card {
+    background-color: #111;
+    border-radius: 12px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    flex: 0 0 300px;
+    /* fixed width so it stays in line */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.contact-info__card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(192, 155, 80, 0.3);
+}
+
+/* ================= ICON ================= */
+.contact-info__icon {
+    background-color: #C09B50;
+    padding: 1rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-info__react-icon {
+    width: 2rem;
+    height: 2rem;
+    color: #000;
+}
+
+/* ================= TITLE ================= */
+.contact-info__title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #C09B50;
+}
+
+/* ================= TEXT ================= */
+.contact-info__text {
+    font-size: 0.95rem;
+    color: #fff;
+}
+
+/* ================= LINK ================= */
+.contact-info__link {
+    font-size: 0.95rem;
+    color: #C09B50;
+    text-decoration: none;
+    display: inline-block;
+    margin: 0.25rem 0;
+    transition: all 0.2s ease;
+}
+
+.contact-info__link:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .contact-info__wrapper {
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-info__wrapper {
+        flex-wrap: wrap;
+        /* allow wrapping on small screens */
+        justify-content: center;
+    }
+
+    .contact-info__card {
+        flex: 1 1 90%;
+        /* full width for smaller devices */
+        max-width: 90%;
+    }
+}

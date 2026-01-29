@@ -1,0 +1,99 @@
+/* Scoped CSS with .services-section as parent */
+
+.services-section {
+    background-color: #ffffff;
+    /* Clean background for high-contrast */
+    padding: 80px 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.services-section .services-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+/* Sticky Header Logic */
+.services-section .services-header {
+    position: relative;
+    /* Default for mobile */
+}
+
+.services-section .main-title {
+    font-size: 3.5rem;
+    color: #000000;
+    margin-bottom: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+.services-section .subtitle {
+    color: #444444;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    max-width: 500px;
+    font-size: 1.1rem;
+}
+
+.services-section .image-wrapper img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    /* Updated shadow to match black/gold theme */
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+    border-bottom: 5px solid #C09B50;
+}
+
+/* Services List Styling */
+.services-section .service-item {
+    margin-bottom: 50px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: transform 0.3s ease;
+}
+
+.services-section .service-item:hover {
+    transform: translateX(10px);
+}
+
+.services-section .service-number {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #C09B50;
+    /* Core Gold Color */
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.services-section .service-title {
+    font-size: 1.75rem;
+    color: #000000;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.services-section .service-desc {
+    color: #555555;
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 450px;
+}
+
+/* Desktop Sticky Adjustments */
+@media (min-width: 1024px) {
+    .services-section .services-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .services-section .services-header {
+        position: sticky;
+        top: 100px;
+        /* Distance from top of viewport when sticking */
+        height: fit-content;
+    }
+}
