@@ -7,7 +7,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: url('../../../assets/hero.jpg') center/cover no-repeat;
+    background: url('../../../assets/hero2.jpg') center/cover no-repeat;
     color: #fff;
     overflow: hidden;
 }
@@ -139,7 +139,6 @@
 }
 
 /* ================= RESPONSIVE ================= */
-
 /* Large screens */
 @media (max-width: 1200px) {
     .hero-section .hero-content {
